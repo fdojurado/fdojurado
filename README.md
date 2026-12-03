@@ -20,7 +20,8 @@ Code for my published papers, so the results can be reproduced:
 |---|---|
 | [contiki-ng-rl-asl](https://github.com/fdojurado/contiki-ng-rl-asl) | *RL-ASL: A Dynamic Listening Optimization for TSCH Networks Using Reinforcement Learning* (IEEE Transactions on Mobile Computing) |
 | [PyNetSim](https://github.com/fdojurado/PyNetSim) | *LEACH-RLC: Enhancing IoT Data Transmission with Optimized Clustering and Reinforcement Learning* (IEEE Internet of Things Journal) |
-| [SDWSN-controller](https://github.com/fdojurado/SDWSN-controller) | Software-defined wireless sensor network controller for Contiki-NG, from my PhD |
+| [HRL-TSCH](https://github.com/fdojurado/HRL-TSCH) | *HRL-TSCH: A Hierarchical Reinforcement Learning-based TSCH Scheduler for IIoT* (IEEE Transactions on Cognitive Communications and Networking) |
+| [SDWSN-controller](https://github.com/fdojurado/SDWSN-controller) | *ELISE: A Reinforcement Learning Framework to Optimize the Slotframe Size of the TSCH Protocol in IoT Networks* (IEEE Systems Journal), on the SDN controller from my PhD |
 
 ## 🛠️ What I work with
 
